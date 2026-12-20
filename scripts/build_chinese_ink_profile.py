@@ -42,7 +42,7 @@ def load_contributions(json_path=None):
     query = {
         "query": """
         query {
-          user(login: "Yeman-sker") {
+          user(login: "yemanl") {
             contributionsCollection {
               contributionCalendar {
                 totalContributions
@@ -577,7 +577,7 @@ def build_chinese_ink_svg(total_contribs, weeks, plate_path: Path, theme="light"
       <path class="{uid}-hz-line" pathLength="100" d="{horizon_line_d}" fill="none" stroke="{ink}" stroke-width="0.90" stroke-linecap="round" stroke-linejoin="round" />
       <line x1="44" y1="516.5" x2="524" y2="516.5" stroke="{faint}" stroke-width="0.65" opacity="0.6" />
     </g>
-    <text class="{uid}-mono" x="44" y="534">JAN — DEC · GITHUB.COM/YEMAN-SKER</text>
+    <text class="{uid}-mono" x="44" y="534">JAN — DEC · GITHUB.COM/YEMANL</text>
 
     <!-- PASS 3 · Live Calligraphic `yeman` Fountain-Pen Signature (clean, zero seal clutter!) -->
     <g transform="translate({sig_tx:.1f}, {sig_ty:.1f}) scale({sig_scale:.3f})">
