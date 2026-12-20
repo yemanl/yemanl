@@ -18,11 +18,11 @@
 | Project | Summary | Stack |
 | :--- | :--- | :--- |
 | [**Wivyn**](https://github.com/Yeman-sker/Wivyn) | Local-first personal AI agent for macOS — native SwiftUI app, strict TypeScript durable core, SQLite WAL mind stores &amp; deterministic evals | `TypeScript` `Swift` `SQLite` |
-| [**Gloss**](https://github.com/Yeman-sker/gloss) | Native macOS AI selection &amp; inline action tool — AX capture with lossless clipboard restore, smart routing, streaming ink panel &amp; in-place writeback | `Go` `Rust` `macOS` |
 | [**Reel**](https://github.com/Yeman-sker/reel) | Agent-native product release demo video &amp; showreel engine with deterministic timelines, hardware `AVAssetReader` decode, Kage shaders &amp; MCP | `Go` `Kage` `MCP` |
-| [**Loupe**](https://github.com/Yeman-sker/Loupe) | Pin a live DOM element in Chrome and hand exact target &amp; context to Claude Code / Codex via MCP ([Site](https://loupe-landing-umber.vercel.app)) | `TypeScript` `MV3` `MCP` |
+| [**Gloss**](https://github.com/Yeman-sker/gloss) | Native macOS AI selection &amp; inline action tool — AX capture with lossless clipboard restore, smart routing, streaming ink panel &amp; in-place writeback | `Go` `Rust` `macOS` |
 | [**Arbor**](https://github.com/Yeman-sker/arbor) | Native, Linear-inspired Git client &amp; workspace inspector | `Go` `Native UI` |
-| [**Solune**](https://github.com/Yeman-sker/solune) | Zero-dependency macOS menu bar utility that auto-toggles the built-in display on external monitor connect | `Swift 6` `macOS` |
+| [**Loupe**](https://github.com/Yeman-sker/Loupe) | Pin a live DOM element in Chrome and hand exact target &amp; context to Claude Code / Codex via MCP ([Site](https://loupe-landing-umber.vercel.app)) | `TypeScript` `MV3` `MCP` |
+| [**Reference Shelf**](https://github.com/Yeman-sker/reference-shelf) | Pin local reference images and cropped regions directly onto your Obsidian canvas without modifying Markdown | `TypeScript` `Obsidian` |
 
 ### Open Source
 
